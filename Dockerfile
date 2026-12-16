@@ -21,4 +21,5 @@ COPY --from=frontend /app/frontend/dist frontend/dist
 RUN useradd --create-home app && mkdir -p /data && chown app /data
 USER app
 EXPOSE 8080
-CMD ["python", "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8080", "--proxy-headers", "--forwarded-allow-ips", "*"]
+# Hosts like Render inject PORT; default to 8080 (Fly.io, local docker run)
+CMD ["sh", "-c", "exec python -m uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8080} --proxy-headers --forwarded-allow-ips '*'"]
