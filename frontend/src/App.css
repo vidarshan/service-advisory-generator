@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+:root {
+  font-family: "Montserrat", sans-serif !important;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+input {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+input,
+button,
+.mantine-Input-input,
+.mantine-TextInput-input {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+.mantine-TagsInput-pill{
+  border-radius: 0 !important;
+}
+
+.is-editor-empty{
+  min-height: 180px !important;
+  background-color: transparent !important;
+}
+
+.copy-text-wrapper {
+  display: inline-block;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.copy-text-wrapper.hide {
+  opacity: 0;
+  transform: translateX(-5px);
+  pointer-events: none;
+}
+
+.mantine-MultiSelect-pill{
+  background-color: #2e2e2e !important;
+  border-radius: 0px !important;
+  color: white !important;
+  font-weight: 600;
+}
+
+#internal-title-container{
+  input{
+    padding-left: 130px;
+  }
+
+  .mantine-Input-section{
+    width: fit-content !important;
+    padding: 0 14px !important;
+  }
+}
+
+
+#template-picker{
+  position: sticky;
+  top: 0;
+  padding: 20px;
+  border: 0px solid #4CAF50;
+  z-index: 10;
+  margin: 20px;
+  backdrop-filter: blur(8px); /* amount of blur */
+  -webkit-backdrop-filter: blur(8px); /* Safari support */
+  background-color: rgba(255, 255, 255, 0.2); /* optional tint */
+  padding: 20px;
+  border: 2px solid #e6e6e6;
+}

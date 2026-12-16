@@ -1,0 +1,30 @@
+{internal}
+true
+
+{internalTitle}
+Network Maintenanace (Eastbrook Campus)
+
+{serviceImpacted}
+Network Connectivity
+
+{clientsImpacted}
+Employees, Students
+
+{emailToAllEmployees}
+true
+
+{serviceType}
+Alert
+
+{internalDescription}
+<p><strong>Regular</strong> <span><strong>network maintenance</strong></span> will be conducted at the Eastbrook campus in the following areas:</p><ul><li><p>South building: Floors 1 and 2</p></li><li><p>South and North building: Floors 3 and 4</p></li></ul><p>During the maintenance window, brief and intermittent disruptions to network connectivity may occur on the affected floors.</p><p></p><p><strong><u>Affected Services:</u></strong></p><ul><li><p>Desktop PCs</p></li><li><p>Desk Phones</p></li><li><p>Internet</p></li><li><p>Wireless Access Points (Wi-Fi)</p></li><li><p>Printers</p></li></ul><p></p><p>Please contact the <a href="https://support.college.example/help/service-advisories">ITS Service Desk</a> for any questions.</p>
+
+
+{includeDate}
+true
+
+{startTime}
+6:00:00
+
+{endTime}
+10:00:00

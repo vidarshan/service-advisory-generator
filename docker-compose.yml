@@ -1,0 +1,8 @@
+# Local demo infrastructure: a fake SMTP server with a web inbox (http://localhost:8025).
+# Run the backend with:  NOTIFIER=smtp SMTP_HOST=localhost SMTP_PORT=1025 ENV=development uvicorn backend.main:app
+services:
+  mailpit:
+    image: axllent/mailpit:latest
+    ports:
+      - "8025:8025"   # web UI
+      - "1025:1025"   # SMTP

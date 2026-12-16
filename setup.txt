@@ -1,0 +1,3 @@
+Assuming that nodejs, npm and python is installed and added to PATH
+
+Navgate to the project folder, then run: setup.bat

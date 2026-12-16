@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-docx
+bs4
+python-dotenv
+python-multipart

@@ -1,0 +1,29 @@
+{internal}
+true
+
+{internalTitle}
+Staff Self Service Unavailable
+
+{serviceImpacted}
+Staff Self Service
+
+{clientsImpacted}
+Employees
+
+{emailToAllEmployees}
+true
+
+{serviceType}
+Alert
+
+{internalDescription}
+<p>Staff Self Service will be unavailable in order to apply an update.</p><p>This does not impact any of the other functionality under StudentPortal.</p>
+
+{includeDate}
+true
+
+{startTime}
+05:00:00
+
+{endTime}
+18:00:00

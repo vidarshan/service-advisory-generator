@@ -1,0 +1,29 @@
+{internal}
+true
+
+{internalTitle}
+Power Outage
+
+{serviceImpacted}
+Desktop PCs, Printers, Internet
+
+{clientsImpacted}
+Employees, Students
+
+{emailToAllEmployees}
+true
+
+{serviceType}
+Alert
+
+{internalDescription}
+<p>An urgent power shutdown will be taking place. Once power is restored, some IT equipment may need to be manually turned on again, e.g. desktop PCs and printers.</p>
+
+{includeDate}
+true
+
+{startTime}
+00:00:00
+
+{endTime}
+15:00:00

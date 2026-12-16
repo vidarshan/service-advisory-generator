@@ -1,0 +1,29 @@
+{internal}
+true
+
+{internalTitle}
+StudentPortal Unavailable
+
+{serviceImpacted}
+StudentPortal
+
+{clientsImpacted}
+Employees, Students
+
+{emailToAllEmployees}
+true
+
+{serviceType}
+Alert
+
+{internalDescription}
+<p>StudentPortal will be unavailable due to a scheduled upgrade.</p>
+
+{includeDate}
+true
+
+{startTime}
+05:00:00
+
+{endTime}
+07:30:00

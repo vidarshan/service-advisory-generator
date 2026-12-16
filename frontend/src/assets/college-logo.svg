@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-label="College">
+  <rect x="2" y="6" width="48" height="48" rx="10" fill="#1f3a5f"/>
+  <path d="M12 42 L26 14 L40 42 Z" fill="#c4d600"/>
+  <text x="62" y="39" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1f3a5f">College</text>
+</svg>
