@@ -10,6 +10,10 @@ correctly formatted Word document, send it through a review process, and notify 
 |---|---|---|
 | ![Dashboard](docs/dashboard.jpg) | ![Detail](docs/advisory-detail.jpg) | ![Inbox](docs/inbox.jpg) |
 
+**Guided tour** (starts on first visit, reopen from the *Guide* menu):
+
+![Guided tour](docs/guided-tour.jpg)
+
 ## The problem
 Issuing a service alert used to be manual: copy a Word template, fill it in by hand, email it around for review, and chase
 people for approval. It was slow and easy to get wrong.
@@ -66,7 +70,9 @@ python3 -m backend.seed                  # adds 5 sample advisories
 # frontend (new terminal)
 cd frontend && cp .env.example .env && npm install --legacy-peer-deps && npm run dev
 ```
-Open http://localhost:5173/servicealerts/. Try it: click **New advisory**, fill in a title and description, turn off the
+Open http://localhost:5173/servicealerts/. A short **guided tour** starts on your first visit; reopen it any time from the
+**Guide** menu in the header, where you can also **run the whole scenario automatically** (an advisory moves through every
+step while you watch) or **reset the demo data**. To try it by hand: click **New advisory**, fill in a title and description, turn off the
 date section, choose **Submit for Review**, then switch persona to **IT Service Desk** and complete the review.
 
 More detail (configuration, tests, Docker and hosting, project layout) is in [docs/development.md](docs/development.md).

@@ -16,6 +16,7 @@ from contextlib import asynccontextmanager
 from backend.workflow import db as workflow_db, service as workflow_service
 from backend.workflow.limits import rate_limit
 from backend.workflow.router import router as workflow_router
+from backend.workflow.demo import router as demo_router
 from backend.utilities.html_to_docx import html_to_docx
 from backend.utilities.document_content import DocumentContent
 from backend.utilities.generate_file_content import generate_file_content
@@ -71,6 +72,7 @@ async def lifespan(_app):
 
 app = FastAPI(lifespan=lifespan)
 app.include_router(workflow_router)
+app.include_router(demo_router)
 
 # Get FE URL
 frontendUrl = os.getenv("FRONTEND_URL", "http://localhost:3000")

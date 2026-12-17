@@ -4,6 +4,7 @@ import App from "./App.jsx";
 import "@mantine/core/styles.css";
 import "@mantine/dates/styles.css";
 import "@mantine/tiptap/styles.css";
+import "driver.js/dist/driver.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

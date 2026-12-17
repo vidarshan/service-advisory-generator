@@ -28,6 +28,7 @@
     "@tiptap/starter-kit": "^2.12.0",
     "axios": "^1.9.0",
     "dayjs": "^1.11.13",
+    "driver.js": "^1.14.0",
     "express": "^5.1.0",
     "moment": "^2.30.1",
     "react": "^19.1.0",

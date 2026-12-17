@@ -110,3 +110,9 @@ button,
   padding: 20px;
   border: 2px solid #e6e6e6;
 }
+/* guided tour (driver.js) */
+.driver-popover { font-family: "Montserrat", sans-serif !important; border-radius: 10px; max-width: 340px; }
+.driver-popover-title { font-weight: 800; color: #1f3a5f; }
+.driver-popover-description { color: #333; line-height: 1.5; }
+.driver-popover-next-btn, .driver-popover-close-btn-inside { background: #c4d600 !important; color: #111 !important; text-shadow: none !important; border-color: #c4d600 !important; font-weight: 700; }
+.driver-popover-progress-text { color: #666; }

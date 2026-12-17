@@ -1,4 +1,4 @@
-import { Badge, Card, Group, Loader, SegmentedControl, Table, Text, Title } from "@mantine/core";
+import { Badge, Card, Group, Loader, SegmentedControl, Table, Text, Title, Tooltip } from "@mantine/core";
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import api from "../api";
@@ -38,7 +38,7 @@ const Advisories = () => {
       {error && <Text c="red">{error}</Text>}
       {!rows && !error && <Loader />}
       {rows && (
-        <Table highlightOnHover verticalSpacing="sm">
+        <Table highlightOnHover verticalSpacing="sm" data-tour="advisories-table">
           <Table.Thead>
             <Table.Tr>
               <Table.Th>Title</Table.Th><Table.Th>Type</Table.Th><Table.Th>Audience</Table.Th>
@@ -54,7 +54,11 @@ const Advisories = () => {
                 <Table.Td><StatusBadge status={a.status} /></Table.Td>
                 <Table.Td>{a.author_email}</Table.Td>
                 <Table.Td>{a.status === "IN_REVIEW" ? fmt(a.due_at) : "-"}</Table.Td>
-                <Table.Td>{needsAction(a) && <Badge color="lime" variant="filled">Needs your action</Badge>}</Table.Td>
+                <Table.Td>{needsAction(a) && (
+                  <Tooltip label="You are the next person who has to act on this advisory" withArrow>
+                    <Badge color="lime" variant="filled">Needs your action</Badge>
+                  </Tooltip>
+                )}</Table.Td>
               </Table.Tr>
             ))}
             {shown.length === 0 && (

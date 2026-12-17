@@ -1,4 +1,4 @@
-import { Button, Group, Paper } from "@mantine/core";
+import { Button, Group, Paper, Tooltip } from "@mantine/core";
 import React from "react";
 import { IoIosRefresh } from "react-icons/io";
 import { IoCheckmark, IoSendOutline } from "react-icons/io5";
@@ -27,15 +27,18 @@ const Actions = ({ loading, form, open, downloadWordDocument, onSubmitForReview 
           Download Document
         </Button>
         {/* upload the document to the review workflow */}
-        <Button
-          loading={loading}
-          leftSection={<IoSendOutline />}
-          color="dark"
-          disabled={!form.getValues().internal && !form.getValues().external}
-          onClick={onSubmitForReview}
-        >
-          Submit for Review
-        </Button>
+        <Tooltip label="Uploads the document to the review workflow and notifies the reviewing teams" multiline w={260} withArrow>
+          <Button
+            data-tour="submit"
+            loading={loading}
+            leftSection={<IoSendOutline />}
+            color="dark"
+            disabled={!form.getValues().internal && !form.getValues().external}
+            onClick={onSubmitForReview}
+          >
+            Submit for Review
+          </Button>
+        </Tooltip>
       </Group>
     </Paper>
   );

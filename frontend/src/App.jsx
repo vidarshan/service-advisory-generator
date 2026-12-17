@@ -11,6 +11,7 @@ import Generator from "./pages/Generator";
 import Advisories from "./pages/Advisories";
 import AdvisoryDetail from "./pages/AdvisoryDetail";
 import Inbox from "./pages/Inbox";
+import { GuideProvider } from "./guide/GuideContext";
 
 const theme = createTheme({
   colors: {
@@ -40,6 +41,7 @@ function App() {
     <MantineProvider defaultColorScheme="light" theme={theme}>
       <PersonaProvider>
         <BrowserRouter basename={import.meta.env.BASE_URL}>
+          <GuideProvider>
           <Routes>
             <Route element={<Shell />}>
               <Route index element={<Generator />} />
@@ -48,6 +50,7 @@ function App() {
               <Route path="inbox" element={<Inbox />} />
             </Route>
           </Routes>
+          </GuideProvider>
         </BrowserRouter>
       </PersonaProvider>
     </MantineProvider>

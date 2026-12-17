@@ -18,6 +18,7 @@ export default defineConfig({
         changeOrigin: true,
       },
       "/advisories": { target: "http://localhost:8000", changeOrigin: true },
+      "/demo": { target: "http://localhost:8000", changeOrigin: true },
       "/outbox": { target: "http://localhost:8000", changeOrigin: true },
     },
   },

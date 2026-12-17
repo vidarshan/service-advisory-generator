@@ -24,6 +24,13 @@ const AdvisoryDetail = () => {
   }, [id]);
   useEffect(load, [load]);
 
+  // keep the page live while the workflow is still running (other people, or the guided scenario, may act)
+  useEffect(() => {
+    if (!a || a.status === "APPROVED" || a.status === "REJECTED") return undefined;
+    const t = setInterval(() => api.get(`/advisories/${id}`).then((r) => setA(r.data)).catch(() => {}), 2500);
+    return () => clearInterval(t);
+  }, [a, id]);
+
   const act = async (fn) => {
     setBusy(true); setError(null);
     try {
@@ -62,7 +69,7 @@ const AdvisoryDetail = () => {
         <StatusBadge status={a.status} />
       </Group>
 
-      <Card withBorder>
+      <Card withBorder data-tour="detail-stepper">
         <Stepper active={activeStep[a.status]} completedIcon={null} size="sm"
                  color={a.status === "REJECTED" ? "red" : "lime"}>
           <Stepper.Step label="Submitted" description={fmt(a.created_at)} />
@@ -78,7 +85,7 @@ const AdvisoryDetail = () => {
         <Grid.Col span={{ base: 12, md: 7 }}>
           <Stack>
             {(canReview || canDecide) && (
-              <Card withBorder shadow="sm">
+              <Card withBorder shadow="sm" data-tour="detail-action">
                 <Title order={5} mb="xs">{canReview ? `Review as ${myReview.name}` : "Final check"}</Title>
                 <Text size="sm" c="dimmed" mb="xs">
                   {canReview
@@ -102,7 +109,7 @@ const AdvisoryDetail = () => {
               </Card>
             )}
 
-            <Card withBorder>
+            <Card withBorder data-tour="detail-teams">
               <Title order={5} mb="xs">Reviewing teams</Title>
               {a.reviews.length === 0 && <Text size="sm" c="dimmed">Team review was skipped for this advisory.</Text>}
               {a.reviews.map((r) => (
@@ -128,7 +135,7 @@ const AdvisoryDetail = () => {
         </Grid.Col>
 
         <Grid.Col span={{ base: 12, md: 5 }}>
-          <Card withBorder>
+          <Card withBorder data-tour="detail-activity">
             <Title order={5} mb="sm">Activity</Title>
             <Divider mb="sm" />
             <Timeline active={a.events.length} bulletSize={14} lineWidth={2} color="lime">

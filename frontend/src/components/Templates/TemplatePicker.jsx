@@ -78,7 +78,7 @@ const TemplatePicker = ({
   }, []);
 
   return (
-    <Card shadow="sm" mb={20} withBorder>
+    <Card shadow="sm" mb={20} withBorder data-tour="form-card">
       <Grid>
         <Grid.Col span={{ xs: 6, sm: 4, md: 3, lg: 3, xl: 3 }}>
           <Select

@@ -55,6 +55,17 @@ Single-process, production-style run (FastAPI serves the built app at `/servicea
 cd frontend && npm run build && cd .. && python3 -m uvicorn backend.main:app
 ```
 
+## Guided tour and demo tools
+The header **Guide** menu offers a spotlight tour ([driver.js](https://driverjs.com), `frontend/src/guide/tour.js`), an
+automatic scenario (`scenario.js`) and a reset button. The last two call `/demo/*` endpoints that exist only when
+`DEMO_MODE=1` or `ENV=development` (everywhere else they return 404 and the menu shows only the tour):
+
+| Endpoint | Purpose |
+|---|---|
+| `GET /demo/config` | `{enabled}` - lets the UI show or hide the tools |
+| `POST /demo/scenario` | creates a student-facing sample advisory that needs all three teams |
+| `POST /demo/reset` | wipes the data and re-seeds it (rate limited, 15 s cooldown) |
+
 ## Tests
 ```bash
 pip install -r backend/requirements-dev.txt && python3 -m pytest backend -q   # workflow, demo safeguards, Word generation

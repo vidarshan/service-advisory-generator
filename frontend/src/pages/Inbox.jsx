@@ -30,7 +30,7 @@ const Inbox = () => {
       {mails && mails.length > 0 && (
         <Grid>
           <Grid.Col span={{ base: 12, md: 4 }}>
-            <Card withBorder p={0}>
+            <Card withBorder p={0} data-tour="inbox-list">
               {mails.map((m) => (
                 <UnstyledButton key={m.id} w="100%" p="sm" onClick={() => setSelected(m)}
                                 style={{ borderBottom: "1px solid #eee", background: selected?.id === m.id ? "#f4f8d8" : undefined }}>
@@ -42,7 +42,7 @@ const Inbox = () => {
           </Grid.Col>
           <Grid.Col span={{ base: 12, md: 8 }}>
             {selected && (
-              <Card withBorder>
+              <Card withBorder data-tour="inbox-preview">
                 <Group justify="space-between" mb="xs">
                   <Text fw={700}>{selected.subject}</Text>
                   {selected.advisory_id && <Link to={`/advisories/${selected.advisory_id}`}>Open advisory</Link>}
